@@ -1,0 +1,41 @@
+#####################
+# UNITY PROJECT
+#####################
+UnityApp/[Ll]ibrary/
+UnityApp/[Tt]emp/
+UnityApp/[Oo]bj/
+UnityApp/[Bb]uild/
+UnityApp/[Bb]uilds/
+UnityApp/[Ll]ogs/
+UnityApp/UserSettings/
+UnityApp/MemoryCaptures/
+
+UnityApp/*.csproj
+UnityApp/*.unityproj
+UnityApp/*.sln
+UnityApp/*.userprefs
+UnityApp/*.pidb
+UnityApp/*.booproj
+UnityApp/*.svd
+UnityApp/*.pdb
+UnityApp/*.mdb
+UnityApp/*.opendb
+UnityApp/*.VC.db
+
+#####################
+# SERVER (נגיד Python)
+#####################
+Server/__pycache__/
+Server/.pytest_cache/
+Server/.mypy_cache/
+Server/.venv/
+Server/venv/
+Server/env/
+Server/.idea/
+Server/.vscode/
+
+#####################
+# כלליים
+#####################
+.DS_Store
+Thumbs.db

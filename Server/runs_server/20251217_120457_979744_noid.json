@@ -1,0 +1,11 @@
+{
+  "request_id": null,
+  "image": {
+    "width": 1280,
+    "height": 720
+  },
+  "conf_threshold": 0.05,
+  "min_area_norm": 0.003,
+  "min_side_px": 12,
+  "detections": []
+}
